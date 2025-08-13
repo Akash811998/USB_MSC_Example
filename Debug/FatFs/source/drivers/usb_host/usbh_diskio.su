@@ -1,0 +1,5 @@
+../FatFs/source/drivers/usb_host/usbh_diskio.c:49:16:USBH_initialize	16	static
+../FatFs/source/drivers/usb_host/usbh_diskio.c:61:16:USBH_status	24	static
+../FatFs/source/drivers/usb_host/usbh_diskio.c:85:16:USBH_read	88	static
+../FatFs/source/drivers/usb_host/usbh_diskio.c:151:16:USBH_write	88	static
+../FatFs/source/drivers/usb_host/usbh_diskio.c:219:16:USBH_ioctl	72	static
