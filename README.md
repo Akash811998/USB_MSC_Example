@@ -1,6 +1,6 @@
 # USB MSC Example for STM32U545 Nucleo Board
 
-This project demonstrates USB Mass Storage Class (MSC) functionality on the STM32U545 Nucleo board, configured to operate as a USB Host.
+This project demonstrates USB Mass Storage Class (MSC) functionality on the STM32U545 Nucleo board, configured to operate as a USB Host using ST USB Classic Middleware.
 
 ## Board Modifications Required
 
